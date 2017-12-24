@@ -18,7 +18,7 @@
 
 * **Default value:** `default_regex: "[Ee]%%SERIES%%"`
 
-For more information on creating regular expressions for series_reminder, visit the [wiki page]()
+For more information about creating regular expressions for series_reminder, visit the [wiki page](https://github.com/relmay/series_reminder/wiki/Creating-regular-expressions-for-series_reminder)
 
 ## Magic word
 This is word that replace with number of series.
