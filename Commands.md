@@ -15,7 +15,9 @@
 
 ## set-regex
 * This command sets up a local regular expression.
-# Example
-`$ series -r "[eE]%SERIES%"`
+
+* Example:
+
+  `$ series -r "[eE]%SERIES%"`
 
 More information about regular expressions in Series Reminder can be found [here](https://github.com/relmay/series_reminder/wiki/Creating-regular-expressions-for-series_reminder).
