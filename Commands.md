@@ -2,8 +2,9 @@
     -o, --open-series [SERIES]       Open the specified series.
     -c, --config [FILE]              Read config from file.
     -s, --set-series [SERIES]        Set last series.
-    -r, --set-regexp [REGEXP]        Set custom regex.
+    -r, --set-regex [REGEX]          Set custom regex.
     -n, --next-series                Open next series.
+    -p, --show-previously            Open previously series.
     -l, --show-last                  Show number of last viewed series.
     -i, --init                       Init program here.
     -v, --version                    Show version of program.
